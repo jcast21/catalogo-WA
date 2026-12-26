@@ -1,0 +1,16 @@
+# Dependencias y build
+node_modules/
+dist/
+dev-dist/
+
+# Secretos: nunca versionar .env (solo .env.example con nombres vacíos)
+.env
+.env.*
+!.env.example
+
+# Archivos locales
+*.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
