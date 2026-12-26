@@ -1,0 +1,35 @@
+{
+  "fase": "F5",
+  "fecha": "2026-12-25T21:59:55.684Z",
+  "commit": "92040c7",
+  "pasos": [
+    {
+      "nombre": "typecheck",
+      "ok": true,
+      "ms": 13836
+    },
+    {
+      "nombre": "lint",
+      "ok": true,
+      "ms": 10587
+    },
+    {
+      "nombre": "test",
+      "ok": true,
+      "ms": 12832
+    },
+    {
+      "nombre": "rls",
+      "ok": true,
+      "ms": 23831
+    },
+    {
+      "nombre": "build",
+      "ok": true,
+      "ms": 25624
+    }
+  ],
+  "js_gzip_kb": 218.9,
+  "secretos": [],
+  "gate": "verde"
+}

@@ -1,0 +1,11 @@
+# Configuración mínima para deploy con Supabase CLI (alternativa al dashboard).
+# project_id se usa como referencia local; el deploy real requiere `supabase link`.
+project_id = "catalogo-ve"
+
+[functions.sync-rates]
+# La función se autentica con x-cron-secret propio, no con el JWT de Supabase.
+verify_jwt = false
+
+[functions.notify-owner]
+# Se autentica con x-webhook-secret propio (Database Webhook), no con el JWT de Supabase.
+verify_jwt = false

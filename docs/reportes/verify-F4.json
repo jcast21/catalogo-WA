@@ -1,0 +1,35 @@
+{
+  "fase": "F4",
+  "fecha": "2026-12-25T20:49:50.778Z",
+  "commit": "b2c1ade",
+  "pasos": [
+    {
+      "nombre": "typecheck",
+      "ok": true,
+      "ms": 11983
+    },
+    {
+      "nombre": "lint",
+      "ok": true,
+      "ms": 10312
+    },
+    {
+      "nombre": "test",
+      "ok": true,
+      "ms": 13068
+    },
+    {
+      "nombre": "rls",
+      "ok": true,
+      "ms": 18377
+    },
+    {
+      "nombre": "build",
+      "ok": true,
+      "ms": 30368
+    }
+  ],
+  "js_gzip_kb": 187.3,
+  "secretos": [],
+  "gate": "verde"
+}

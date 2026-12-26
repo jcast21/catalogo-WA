@@ -1,0 +1,60 @@
+{
+  "commit": "fe87269",
+  "fecha": "2026-12-26T02:56:24.614Z",
+  "resultados": [
+    {
+      "id": "R-01",
+      "desc": "anon no lee orders",
+      "ok": true,
+      "d": "s=200 filas=0"
+    },
+    {
+      "id": "R-02",
+      "desc": "anon no lee order_items",
+      "ok": true,
+      "d": "s=200"
+    },
+    {
+      "id": "R-03",
+      "desc": "anon no lee memberships",
+      "ok": true,
+      "d": "s=200"
+    },
+    {
+      "id": "R-04",
+      "desc": "anon no lee profiles",
+      "ok": true,
+      "d": "s=200"
+    },
+    {
+      "id": "R-05",
+      "desc": "anon no inserta orders",
+      "ok": true,
+      "d": "s=401"
+    },
+    {
+      "id": "R-06",
+      "desc": "anon no actualiza products",
+      "ok": true,
+      "d": "s=401"
+    },
+    {
+      "id": "R-07",
+      "desc": "negocio inactivo invisible",
+      "ok": true,
+      "d": "s=200"
+    },
+    {
+      "id": "R-08",
+      "desc": "create_order rechaza payload vacío",
+      "ok": true,
+      "d": "{\"code\":\"P0001\",\"details\":null,\"hint\":null,\"message\":\"nombre inválido: debe tener entre 2 y 80 caracteres\"}"
+    },
+    {
+      "id": "R-09",
+      "desc": "get_order_status no filtra datos",
+      "ok": true,
+      "d": "s=400"
+    }
+  ]
+}
