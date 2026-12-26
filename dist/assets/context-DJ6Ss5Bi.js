@@ -1,0 +1,1 @@
+import{_ as e,m as t}from"./index-2PZ1P-dF.js";var n=e(t(),1),r=n.createContext(null);function i(){let e=n.useContext(r);if(!e)throw Error(`useCart debe usarse dentro de CartProvider`);return e}export{i as n,r as t};
