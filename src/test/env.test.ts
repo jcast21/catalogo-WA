@@ -27,4 +27,9 @@ describe('Validación de variables de entorno', () => {
     }
     expect(leerEnv(sinNombre).VITE_APP_NAME).toBe('Catálogo VE')
   })
+
+  it('usa el nombre por defecto si VITE_APP_NAME viene vacío o en blanco (regresión deploy)', () => {
+    expect(leerEnv({ ...base, VITE_APP_NAME: '' }).VITE_APP_NAME).toBe('Catálogo VE')
+    expect(leerEnv({ ...base, VITE_APP_NAME: '   ' }).VITE_APP_NAME).toBe('Catálogo VE')
+  })
 })
