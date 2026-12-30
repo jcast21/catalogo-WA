@@ -10,6 +10,7 @@ dev-dist/
 
 # Archivos locales
 *.local
+*.local.sql
 
 # Sistema operativo
 .DS_Store
